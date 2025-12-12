@@ -1,29 +1,49 @@
 {
   "employees": [
     {
-      "id": 1,
-      "name": "Kiran",
-      "gender": "Male",
-      "salary": 30000,
-      "department": [
-        "HR"
-      ],
-      "profilePic": "pic1.jpg",
-      "startDate": "2024-11-10",
-      "notes": ""
+      "name": "Test User",
+      "profilePic": "pic3.jpg",
+      "department": [],
+      "salary": "50000",
+      "notes": "undefined",
+      "startDate": "2024-12-31T18:30:00.000Z",
+      "id": "cba0"
     },
     {
-      "name": "Vasanth",
+      "id": "e968",
+      "name": "Test User",
       "profilePic": "pic3.jpg",
       "gender": "Male",
       "department": [
-        "Finance",
         "Engineer"
       ],
-      "salary": "55000",
+      "salary": "52188",
       "notes": "",
-      "startDate": "2025-11-30T18:30:00.000Z",
-      "id": "6dfc"
+      "startDate": "2025-12-07T18:30:00.000Z"
+    },
+    {
+      "id": "d8a9",
+      "name": "Dharani",
+      "profilePic": "pic2.jpg",
+      "gender": "Female",
+      "department": [
+        "HR"
+      ],
+      "salary": "52928",
+      "notes": "",
+      "startDate": "2025-12-02T18:30:00.000Z"
+    },
+    {
+      "id": "00f2",
+      "name": "Johnny",
+      "profilePic": "pic3.jpg",
+      "gender": "Female",
+      "department": [
+        "HR"
+      ],
+      "salary": "62843",
+      "notes": "",
+      "startDate": "2025-12-04T18:30:00.000Z"
     }
   ]
 }
